@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15",
-  "fetchedAt": "2026-12-15T03:31:55Z",
+  "updatedAt": "2026-12-16",
+  "fetchedAt": "2026-12-16T03:25:56Z",
   "source": "네이버 금융",
   "capUnit": "억원",
   "markets": [
@@ -8,420 +8,420 @@
       "id": "kospi",
       "name": "코스피",
       "index": {
-        "value": 4943.65,
-        "change": -187.59,
-        "changePct": -3.66
+        "value": 5032.77,
+        "change": 22.73,
+        "changePct": 0.45
       },
-      "totalCap": 30390183,
+      "totalCap": 31110304,
       "sectors": [
         {
           "name": "반도체와반도체장비",
-          "cap": 18869794,
-          "changePct": -3.64,
+          "cap": 19585705,
+          "changePct": 1.74,
           "stocks": [
             {
               "code": "005930",
               "name": "삼성전자",
-              "price": 171100,
-              "change": -4400,
-              "changePct": -2.51,
-              "cap": 10002983
+              "price": 173500,
+              "change": 1800,
+              "changePct": 1.05,
+              "cap": 10143293
             },
             {
               "code": "000660",
               "name": "SK하이닉스",
-              "price": 1131500,
-              "change": -59500,
-              "changePct": -5,
-              "cap": 7997432
+              "price": 1181000,
+              "change": 26000,
+              "changePct": 2.25,
+              "cap": 8347297
             },
             {
               "code": "402340",
               "name": "SK스퀘어",
-              "price": 659000,
-              "change": -28000,
-              "changePct": -4.08,
-              "cap": 869379
+              "price": 707000,
+              "change": 29000,
+              "changePct": 4.28,
+              "cap": 932703
+            },
+            {
+              "code": "042700",
+              "name": "한미반도체",
+              "price": 170400,
+              "change": 7500,
+              "changePct": 4.6,
+              "cap": 162412
             }
           ]
         },
         {
           "name": "기타",
-          "cap": 3381611,
-          "changePct": -3.16,
+          "cap": 3238771,
+          "changePct": -1.52,
           "stocks": [
+            {
+              "code": "012330",
+              "name": "현대모비스",
+              "price": 384000,
+              "change": -5000,
+              "changePct": -1.29,
+              "cap": 344911
+            },
             {
               "code": "012450",
               "name": "한화에어로스페이스",
-              "price": 661000,
-              "change": -37000,
-              "changePct": -5.3,
-              "cap": 340834
+              "price": 655000,
+              "change": -20000,
+              "changePct": -2.96,
+              "cap": 337740
             },
             {
               "code": "034020",
               "name": "두산에너빌리티",
-              "price": 46550,
-              "change": -2050,
-              "changePct": -4.22,
-              "cap": 298181
-            },
-            {
-              "code": "035420",
-              "name": "NAVER",
-              "price": 153100,
-              "change": -6500,
-              "changePct": -4.07,
-              "cap": 242951
+              "price": 47750,
+              "change": -50,
+              "changePct": -0.1,
+              "cap": 305868
             },
             {
               "code": "066570",
               "name": "LG전자",
-              "price": 149000,
-              "change": -2600,
-              "changePct": -1.72,
-              "cap": 242698
+              "price": 149300,
+              "change": -2100,
+              "changePct": -1.39,
+              "cap": 243187
+            },
+            {
+              "code": "035420",
+              "name": "NAVER",
+              "price": 148200,
+              "change": -7700,
+              "changePct": -4.94,
+              "cap": 235175
             },
             {
               "code": "000810",
               "name": "삼성화재",
-              "price": 503000,
-              "change": -27000,
-              "changePct": -5.09,
-              "cap": 224577
-            },
-            {
-              "code": "018260",
-              "name": "삼성에스디에스",
-              "price": 281500,
-              "change": 3500,
-              "changePct": 1.26,
-              "cap": 217819
+              "price": 512000,
+              "change": 1000,
+              "changePct": 0.2,
+              "cap": 228595
             },
             {
               "code": "005490",
               "name": "POSCO홀딩스",
-              "price": 270000,
-              "change": -7500,
-              "changePct": -2.7,
-              "cap": 213952
+              "price": 271500,
+              "change": -3000,
+              "changePct": -1.09,
+              "cap": 215141
+            },
+            {
+              "code": "018260",
+              "name": "삼성에스디에스",
+              "price": 273000,
+              "change": -13500,
+              "changePct": -4.71,
+              "cap": 211241
             },
             {
               "code": "011200",
               "name": "HMM",
-              "price": 21800,
-              "change": -1400,
-              "changePct": -6.03,
-              "cap": 205626
+              "price": 22350,
+              "change": 100,
+              "changePct": 0.45,
+              "cap": 210814
             },
             {
               "code": "010130",
               "name": "고려아연",
-              "price": 952000,
-              "change": -15000,
-              "changePct": -1.55,
-              "cap": 198711
+              "price": 968000,
+              "change": -16000,
+              "changePct": -1.63,
+              "cap": 202050
             },
             {
               "code": "138040",
               "name": "메리츠금융지주",
-              "price": 117200,
-              "change": -6400,
-              "changePct": -5.18,
-              "cap": 196131
-            },
-            {
-              "code": "051910",
-              "name": "LG화학",
-              "price": 254500,
-              "change": -7000,
-              "changePct": -2.68,
-              "cap": 179658
+              "price": 119400,
+              "change": 1100,
+              "changePct": 0.93,
+              "cap": 199813
             },
             {
               "code": "015760",
               "name": "한국전력",
-              "price": 27500,
-              "change": -800,
-              "changePct": -2.83,
-              "cap": 176540
+              "price": 27400,
+              "change": -400,
+              "changePct": -1.44,
+              "cap": 175898
             },
             {
               "code": "033780",
               "name": "KT&G",
-              "price": 163800,
-              "change": -3200,
-              "changePct": -1.92,
-              "cap": 170042
-            },
-            {
-              "code": "003670",
-              "name": "포스코퓨처엠",
-              "price": 180700,
-              "change": -5700,
-              "changePct": -3.06,
-              "cap": 160726
+              "price": 162400,
+              "change": -2200,
+              "changePct": -1.34,
+              "cap": 168588
             },
             {
               "code": "086280",
               "name": "현대글로비스",
-              "price": 212500,
-              "change": -2000,
-              "changePct": -0.93,
-              "cap": 159375
-            },
-            {
-              "code": "017670",
-              "name": "SK텔레콤",
-              "price": 71600,
-              "change": -1200,
-              "changePct": -1.65,
-              "cap": 153790
+              "price": 213000,
+              "change": -3000,
+              "changePct": -1.39,
+              "cap": 159750
             }
           ]
         },
         {
           "name": "은행",
-          "cap": 1315670,
-          "changePct": -8.92,
+          "cap": 1348749,
+          "changePct": 0.67,
           "stocks": [
             {
               "code": "105560",
               "name": "KB금융",
-              "price": 132400,
-              "change": -11900,
-              "changePct": -8.25,
-              "cap": 469607
+              "price": 135300,
+              "change": 1300,
+              "changePct": 0.97,
+              "cap": 479893
             },
             {
               "code": "055550",
               "name": "신한지주",
-              "price": 79100,
-              "change": -7400,
-              "changePct": -8.55,
-              "cap": 366163
+              "price": 80300,
+              "change": 200,
+              "changePct": 0.25,
+              "cap": 371718
             },
             {
               "code": "086790",
               "name": "하나금융지주",
-              "price": 102300,
-              "change": -12200,
-              "changePct": -10.66,
-              "cap": 275273
+              "price": 105900,
+              "change": 300,
+              "changePct": 0.28,
+              "cap": 284960
             },
             {
               "code": "316140",
               "name": "우리금융지주",
-              "price": 27775,
-              "change": -2675,
-              "changePct": -8.78,
-              "cap": 204627
+              "price": 28800,
+              "change": 350,
+              "changePct": 1.23,
+              "cap": 212178
             }
           ]
         },
         {
           "name": "전기제품",
-          "cap": 1187911,
-          "changePct": -0.98,
+          "cap": 1221059,
+          "changePct": 1.77,
           "stocks": [
             {
               "code": "373220",
               "name": "LG에너지솔루션",
-              "price": 347000,
-              "change": 1000,
-              "changePct": 0.29,
-              "cap": 811980
+              "price": 356000,
+              "change": 7500,
+              "changePct": 2.15,
+              "cap": 833040
             },
             {
               "code": "006400",
               "name": "삼성SDI",
-              "price": 466500,
-              "change": -18000,
-              "changePct": -3.72,
-              "cap": 375931
+              "price": 481500,
+              "change": 4500,
+              "changePct": 0.94,
+              "cap": 388019
             }
           ]
         },
         {
           "name": "제약",
-          "cap": 1182331,
-          "changePct": -6.44,
+          "cap": 1169811,
+          "changePct": -1.78,
           "stocks": [
             {
               "code": "207940",
               "name": "삼성바이오로직스",
-              "price": 1407000,
-              "change": -113000,
-              "changePct": -7.43,
-              "cap": 683253
+              "price": 1386000,
+              "change": -39000,
+              "changePct": -2.74,
+              "cap": 673055
             },
             {
               "code": "068270",
               "name": "셀트리온",
-              "price": 215000,
-              "change": -11500,
-              "changePct": -5.08,
-              "cap": 499078
+              "price": 214000,
+              "change": -1000,
+              "changePct": -0.47,
+              "cap": 496756
             }
           ]
         },
         {
           "name": "자동차",
-          "cap": 922028,
-          "changePct": -1.86,
+          "cap": 910304,
+          "changePct": -2.48,
           "stocks": [
             {
               "code": "005380",
               "name": "현대차",
-              "price": 265500,
-              "change": -5500,
-              "changePct": -2.03,
-              "cap": 540204
+              "price": 263000,
+              "change": -6000,
+              "changePct": -2.23,
+              "cap": 535117
             },
             {
               "code": "000270",
               "name": "기아",
-              "price": 97800,
-              "change": -1600,
-              "changePct": -1.61,
-              "cap": 381824
+              "price": 96100,
+              "change": -2800,
+              "changePct": -2.83,
+              "cap": 375187
             }
           ]
         },
         {
           "name": "전자장비와기기",
-          "cap": 664027,
-          "changePct": -2.74,
+          "cap": 711084,
+          "changePct": 4.73,
           "stocks": [
             {
               "code": "009150",
               "name": "삼성전기",
-              "price": 889000,
-              "change": -25000,
-              "changePct": -2.74,
-              "cap": 664027
-            }
-          ]
-        },
-        {
-          "name": "전기장비",
-          "cap": 583574,
-          "changePct": -1.35,
-          "stocks": [
-            {
-              "code": "010120",
-              "name": "LS ELECTRIC",
-              "price": 142700,
-              "change": -1200,
-              "changePct": -0.83,
-              "cap": 214050
-            },
-            {
-              "code": "298040",
-              "name": "효성중공업",
-              "price": 2030000,
-              "change": -24000,
-              "changePct": -1.17,
-              "cap": 189288
-            },
-            {
-              "code": "267260",
-              "name": "HD현대일렉트릭",
-              "price": 500000,
-              "change": -11000,
-              "changePct": -2.15,
-              "cap": 180236
-            }
-          ]
-        },
-        {
-          "name": "석유와가스",
-          "cap": 549414,
-          "changePct": -5.11,
-          "stocks": [
-            {
-              "code": "034730",
-              "name": "SK",
-              "price": 547000,
-              "change": -32000,
-              "changePct": -5.53,
-              "cap": 396590
-            },
-            {
-              "code": "096770",
-              "name": "SK이노베이션",
-              "price": 90400,
-              "change": -3800,
-              "changePct": -4.03,
-              "cap": 152824
-            }
-          ]
-        },
-        {
-          "name": "생명보험",
-          "cap": 479000,
-          "changePct": -6.81,
-          "stocks": [
-            {
-              "code": "032830",
-              "name": "삼성생명",
-              "price": 239500,
-              "change": -17500,
-              "changePct": -6.81,
-              "cap": 479000
+              "price": 952000,
+              "change": 43000,
+              "changePct": 4.73,
+              "cap": 711084
             }
           ]
         },
         {
           "name": "조선",
-          "cap": 454957,
-          "changePct": -2.34,
+          "cap": 613455,
+          "changePct": -0.73,
           "stocks": [
             {
               "code": "329180",
               "name": "HD현대중공업",
-              "price": 260500,
-              "change": -7000,
-              "changePct": -2.62,
-              "cap": 273424
+              "price": 265500,
+              "change": -500,
+              "changePct": -0.19,
+              "cap": 278672
             },
             {
               "code": "009540",
               "name": "HD한국조선해양",
-              "price": 256500,
-              "change": -5000,
-              "changePct": -1.91,
-              "cap": 181533
+              "price": 250500,
+              "change": -7500,
+              "changePct": -2.91,
+              "cap": 177287
+            },
+            {
+              "code": "042660",
+              "name": "한화오션",
+              "price": 51400,
+              "change": 400,
+              "changePct": 0.78,
+              "cap": 157496
+            }
+          ]
+        },
+        {
+          "name": "전기장비",
+          "cap": 605241,
+          "changePct": 1.74,
+          "stocks": [
+            {
+              "code": "010120",
+              "name": "LS ELECTRIC",
+              "price": 146300,
+              "change": 700,
+              "changePct": 0.48,
+              "cap": 219450
+            },
+            {
+              "code": "298040",
+              "name": "효성중공업",
+              "price": 2131000,
+              "change": 53000,
+              "changePct": 2.55,
+              "cap": 198706
+            },
+            {
+              "code": "267260",
+              "name": "HD현대일렉트릭",
+              "price": 519000,
+              "change": 12000,
+              "changePct": 2.37,
+              "cap": 187085
+            }
+          ]
+        },
+        {
+          "name": "생명보험",
+          "cap": 493000,
+          "changePct": 1.02,
+          "stocks": [
+            {
+              "code": "032830",
+              "name": "삼성생명",
+              "price": 246500,
+              "change": 2500,
+              "changePct": 1.02,
+              "cap": 493000
             }
           ]
         },
         {
           "name": "복합기업",
-          "cap": 450015,
-          "changePct": -5.45,
+          "cap": 459745,
+          "changePct": -0.18,
           "stocks": [
             {
               "code": "028260",
               "name": "삼성물산",
-              "price": 277500,
-              "change": -16000,
-              "changePct": -5.45,
-              "cap": 450015
+              "price": 283500,
+              "change": -500,
+              "changePct": -0.18,
+              "cap": 459745
             }
           ]
         },
         {
-          "name": "자동차부품",
-          "cap": 349851,
+          "name": "석유와가스",
+          "cap": 402390,
           "changePct": 0.0,
           "stocks": [
             {
-              "code": "012330",
-              "name": "현대모비스",
-              "price": 389500,
+              "code": "034730",
+              "name": "SK",
+              "price": 555000,
               "change": 0,
               "changePct": 0.0,
-              "cap": 349851
+              "cap": 402390
+            }
+          ]
+        },
+        {
+          "name": "화학",
+          "cap": 350990,
+          "changePct": 2.62,
+          "stocks": [
+            {
+              "code": "051910",
+              "name": "LG화학",
+              "price": 266500,
+              "change": 11000,
+              "changePct": 4.31,
+              "cap": 188129
+            },
+            {
+              "code": "003670",
+              "name": "포스코퓨처엠",
+              "price": 183100,
+              "change": 1200,
+              "changePct": 0.66,
+              "cap": 162861
             }
           ]
         }
@@ -431,340 +431,333 @@
       "id": "kosdaq",
       "name": "코스닥",
       "index": {
-        "value": 723.99,
-        "change": -10.18,
-        "changePct": -1.39
+        "value": 731.81,
+        "change": -8.71,
+        "changePct": -1.18
       },
-      "totalCap": 1223322,
+      "totalCap": 1238284,
       "sectors": [
         {
           "name": "반도체와반도체장비",
-          "cap": 338216,
-          "changePct": -1.27,
+          "cap": 356197,
+          "changePct": 2.21,
           "stocks": [
             {
               "code": "036930",
               "name": "주성엔지니어링",
-              "price": 141700,
-              "change": -300,
-              "changePct": -0.21,
-              "cap": 65864
-            },
-            {
-              "code": "058470",
-              "name": "리노공업",
-              "price": 51000,
-              "change": -1000,
-              "changePct": -1.92,
-              "cap": 38868
+              "price": 147600,
+              "change": 1800,
+              "changePct": 1.23,
+              "cap": 68606
             },
             {
               "code": "222800",
               "name": "심텍",
-              "price": 94900,
-              "change": -2900,
-              "changePct": -2.97,
-              "cap": 37755
+              "price": 104700,
+              "change": 7400,
+              "changePct": 7.61,
+              "cap": 41653
+            },
+            {
+              "code": "058470",
+              "name": "리노공업",
+              "price": 52800,
+              "change": 400,
+              "changePct": 0.76,
+              "cap": 40240
             },
             {
               "code": "039030",
               "name": "이오테크닉스",
-              "price": 282500,
-              "change": -3000,
-              "changePct": -1.05,
-              "cap": 34803
-            },
-            {
-              "code": "403870",
-              "name": "HPSP",
-              "price": 40450,
-              "change": -500,
-              "changePct": -1.22,
-              "cap": 33290
+              "price": 296000,
+              "change": 6500,
+              "changePct": 2.25,
+              "cap": 36466
             },
             {
               "code": "240810",
               "name": "원익IPS",
-              "price": 66800,
-              "change": -800,
-              "changePct": -1.18,
-              "cap": 32788
+              "price": 70700,
+              "change": 1900,
+              "changePct": 2.76,
+              "cap": 34702
+            },
+            {
+              "code": "403870",
+              "name": "HPSP",
+              "price": 41850,
+              "change": 450,
+              "changePct": 1.09,
+              "cap": 34443
             },
             {
               "code": "031980",
               "name": "피에스케이홀딩스",
-              "price": 119800,
-              "change": -1700,
-              "changePct": -1.4,
-              "cap": 25832
-            },
-            {
-              "code": "030530",
-              "name": "원익홀딩스",
-              "price": 30050,
-              "change": 350,
-              "changePct": 1.18,
-              "cap": 23210
-            },
-            {
-              "code": "319660",
-              "name": "피에스케이",
-              "price": 79100,
-              "change": -1100,
-              "changePct": -1.37,
-              "cap": 22913
+              "price": 129200,
+              "change": 5100,
+              "changePct": 4.11,
+              "cap": 27859
             },
             {
               "code": "095340",
               "name": "ISC",
-              "price": 108000,
-              "change": -3600,
-              "changePct": -3.23,
-              "cap": 22893
+              "price": 115000,
+              "change": 3000,
+              "changePct": 2.68,
+              "cap": 24377
+            },
+            {
+              "code": "319660",
+              "name": "피에스케이",
+              "price": 83600,
+              "change": 2800,
+              "changePct": 3.47,
+              "cap": 24216
+            },
+            {
+              "code": "030530",
+              "name": "원익홀딩스",
+              "price": 30600,
+              "change": -1700,
+              "changePct": -5.26,
+              "cap": 23635
             }
           ]
         },
         {
           "name": "생물공학",
-          "cap": 173343,
-          "changePct": -5.41,
+          "cap": 175915,
+          "changePct": -1.98,
           "stocks": [
             {
               "code": "196170",
               "name": "알테오젠",
-              "price": 173000,
-              "change": -9900,
-              "changePct": -5.41,
-              "cap": 120529
+              "price": 176700,
+              "change": -2600,
+              "changePct": -1.45,
+              "cap": 123107
             },
             {
               "code": "298380",
               "name": "에이비엘바이오",
-              "price": 50150,
-              "change": -2350,
-              "changePct": -4.48,
-              "cap": 28078
+              "price": 49050,
+              "change": -2850,
+              "changePct": -5.49,
+              "cap": 27462
             },
             {
               "code": "145020",
               "name": "휴젤",
-              "price": 202500,
-              "change": -14000,
-              "changePct": -6.47,
-              "cap": 24736
+              "price": 207500,
+              "change": -1500,
+              "changePct": -0.72,
+              "cap": 25346
             }
           ]
         },
         {
           "name": "기계",
-          "cap": 154667,
-          "changePct": 2.32,
+          "cap": 168291,
+          "changePct": -7.48,
           "stocks": [
             {
               "code": "277810",
               "name": "레인보우로보틱스",
-              "price": 584000,
-              "change": 20000,
-              "changePct": 3.55,
-              "cap": 113295
+              "price": 557000,
+              "change": -52000,
+              "changePct": -8.54,
+              "cap": 108057
             },
             {
               "code": "108490",
               "name": "로보티즈",
-              "price": 282000,
-              "change": -3000,
-              "changePct": -1.05,
-              "cap": 41372
+              "price": 270500,
+              "change": -18500,
+              "changePct": -6.4,
+              "cap": 39685
+            },
+            {
+              "code": "319400",
+              "name": "현대무벡스",
+              "price": 18450,
+              "change": -760,
+              "changePct": -3.96,
+              "cap": 20549
             }
           ]
         },
         {
           "name": "전기제품",
-          "cap": 126617,
-          "changePct": -2.31,
+          "cap": 127247,
+          "changePct": -1.33,
           "stocks": [
             {
               "code": "247540",
               "name": "에코프로비엠",
-              "price": 94000,
-              "change": -4200,
-              "changePct": -4.28,
-              "cap": 101268
+              "price": 95800,
+              "change": -100,
+              "changePct": -0.1,
+              "cap": 103207
             },
             {
               "code": "058610",
               "name": "에스피지",
-              "price": 114300,
-              "change": 6000,
-              "changePct": 5.54,
-              "cap": 25349
+              "price": 108400,
+              "change": -7700,
+              "changePct": -6.63,
+              "cap": 24040
             }
           ]
         },
         {
           "name": "제약",
-          "cap": 104462,
-          "changePct": -0.93,
+          "cap": 105874,
+          "changePct": -2.71,
           "stocks": [
             {
               "code": "000250",
               "name": "삼천당제약",
-              "price": 192100,
-              "change": 1700,
-              "changePct": 0.89,
-              "cap": 45062
+              "price": 194700,
+              "change": -5300,
+              "changePct": -2.65,
+              "cap": 45672
             },
             {
               "code": "310210",
               "name": "보로노이",
-              "price": 183200,
-              "change": -5800,
-              "changePct": -3.07,
-              "cap": 34106
+              "price": 190100,
+              "change": 1000,
+              "changePct": 0.53,
+              "cap": 35390
             },
             {
               "code": "141080",
               "name": "리가켐바이오",
-              "price": 68300,
-              "change": -900,
-              "changePct": -1.3,
-              "cap": 25294
+              "price": 67000,
+              "change": -5400,
+              "changePct": -7.46,
+              "cap": 24812
             }
           ]
         },
         {
           "name": "화학",
-          "cap": 95315,
-          "changePct": -3.57,
+          "cap": 96673,
+          "changePct": -0.42,
           "stocks": [
             {
               "code": "086520",
               "name": "에코프로",
-              "price": 70200,
-              "change": -2600,
-              "changePct": -3.57,
-              "cap": 95315
+              "price": 71200,
+              "change": -300,
+              "changePct": -0.42,
+              "cap": 96673
             }
           ]
         },
         {
           "name": "건강관리장비와용품",
-          "cap": 61603,
-          "changePct": -2.75,
+          "cap": 61018,
+          "changePct": -2.69,
           "stocks": [
             {
               "code": "028300",
               "name": "HLB",
-              "price": 27200,
-              "change": -350,
-              "changePct": -1.27,
-              "cap": 36252
+              "price": 26800,
+              "change": -800,
+              "changePct": -2.9,
+              "cap": 35719
             },
             {
               "code": "214450",
               "name": "파마리서치",
-              "price": 244000,
-              "change": -12500,
-              "changePct": -4.87,
-              "cap": 25351
-            }
-          ]
-        },
-        {
-          "name": "기타",
-          "cap": 42523,
-          "changePct": 0.57,
-          "stocks": [
-            {
-              "code": "041510",
-              "name": "에스엠",
-              "price": 93500,
-              "change": -700,
-              "changePct": -0.74,
-              "cap": 21407
-            },
-            {
-              "code": "257720",
-              "name": "실리콘투",
-              "price": 32200,
-              "change": 600,
-              "changePct": 1.9,
-              "cap": 21116
-            }
-          ]
-        },
-        {
-          "name": "소프트웨어",
-          "cap": 29318,
-          "changePct": -1.13,
-          "stocks": [
-            {
-              "code": "053800",
-              "name": "안랩",
-              "price": 263500,
-              "change": -3000,
-              "changePct": -1.13,
-              "cap": 29318
-            }
-          ]
-        },
-        {
-          "name": "자동차부품",
-          "cap": 26985,
-          "changePct": 1.71,
-          "stocks": [
-            {
-              "code": "437730",
-              "name": "삼현",
-              "price": 83400,
-              "change": 1400,
-              "changePct": 1.71,
-              "cap": 26985
-            }
-          ]
-        },
-        {
-          "name": "생명과학도구및서비스",
-          "cap": 24865,
-          "changePct": -0.18,
-          "stocks": [
-            {
-              "code": "226950",
-              "name": "올릭스",
-              "price": 108700,
-              "change": -200,
-              "changePct": -0.18,
-              "cap": 24865
+              "price": 243500,
+              "change": -6000,
+              "changePct": -2.4,
+              "cap": 25299
             }
           ]
         },
         {
           "name": "통신장비",
-          "cap": 23758,
-          "changePct": -1.16,
+          "cap": 45073,
+          "changePct": -0.3,
           "stocks": [
             {
               "code": "010170",
               "name": "대한광통신",
-              "price": 15280,
-              "change": -180,
-              "changePct": -1.16,
-              "cap": 23758
+              "price": 15160,
+              "change": -510,
+              "changePct": -3.25,
+              "cap": 23572
+            },
+            {
+              "code": "218410",
+              "name": "RFHIC",
+              "price": 80900,
+              "change": 2300,
+              "changePct": 2.93,
+              "cap": 21501
+            }
+          ]
+        },
+        {
+          "name": "소프트웨어",
+          "cap": 29040,
+          "changePct": -5.09,
+          "stocks": [
+            {
+              "code": "053800",
+              "name": "안랩",
+              "price": 261000,
+              "change": -14000,
+              "changePct": -5.09,
+              "cap": 29040
+            }
+          ]
+        },
+        {
+          "name": "자동차부품",
+          "cap": 26018,
+          "changePct": -6.75,
+          "stocks": [
+            {
+              "code": "437730",
+              "name": "삼현",
+              "price": 80100,
+              "change": -5800,
+              "changePct": -6.75,
+              "cap": 26018
+            }
+          ]
+        },
+        {
+          "name": "생명과학도구및서비스",
+          "cap": 25508,
+          "changePct": -2.19,
+          "stocks": [
+            {
+              "code": "226950",
+              "name": "올릭스",
+              "price": 111500,
+              "change": -2500,
+              "changePct": -2.19,
+              "cap": 25508
             }
           ]
         },
         {
           "name": "게임엔터테인먼트",
-          "cap": 21650,
-          "changePct": -1.15,
+          "cap": 21430,
+          "changePct": 0.15,
           "stocks": [
             {
               "code": "263750",
               "name": "펄어비스",
-              "price": 34450,
-              "change": -400,
-              "changePct": -1.15,
-              "cap": 21650
+              "price": 34100,
+              "change": 50,
+              "changePct": 0.15,
+              "cap": 21430
             }
           ]
         }
